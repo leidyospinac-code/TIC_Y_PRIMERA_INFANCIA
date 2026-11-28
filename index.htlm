@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIC y Primera Infancia: uso pedagógico, seguro y responsable</title>
+<meta name="description" content="Guía interactiva para familias y docentes sobre el uso pedagógico, seguro y responsable de la tecnología en la primera infancia.">
+<style>
+:root{
+  --bg:#f3f8f4; --surface:#ffffff; --ink:#1f3a34; --muted:#52695f;
+  --teal:#0f766e; --sun:#f5b335; --berry:#b4366b; --sky:#dff1f5; --line:#cfe0d6;
+  --ok:#1a7f4b; --no:#b3392b;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#142420;--surface:#1c332d;--ink:#e8f3ee;--muted:#a9c2b7;--teal:#4cc2b4;--sky:#1f3d3c;--line:#2f4d44;--ok:#6fd6a0;--no:#ff9b8c}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Trebuchet MS","Segoe UI",system-ui,sans-serif}
+h1,h2,h3{font-family:"Georgia","Palatino Linotype",serif;line-height:1.2;margin:0 0 .5em}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.hero{background:var(--teal);color:#fff;padding:56px 0 48px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);max-width:18ch}
+.hero p{max-width:55ch;font-size:1.1rem;margin:0 0 20px}
+nav{display:flex;flex-wrap:wrap;gap:10px}
+nav a{background:#ffffff22;color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;border:1px solid #ffffff66}
+nav a:hover{background:#fff;color:var(--teal)}
+section{padding:44px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.pill{display:inline-block;background:var(--sky);padding:2px 12px;border-radius:999px;font-size:.9rem;margin-bottom:8px}
+button{font:inherit;cursor:pointer;border-radius:10px;border:2px solid var(--teal);background:var(--surface);color:var(--ink);padding:10px 16px}
+button:hover{background:var(--sky)}
+button.primary{background:var(--teal);color:#fff}
+/* Acordeón */
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details[open] summary{margin-bottom:8px}
+/* Semáforo */
+.tl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.tl button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#tl-out{min-height:5.5em}
+/* Quiz */
+.opt{display:block;width:100%;text-align:left;margin:8px 0}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,transparent)}
+.opt.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 18%,transparent)}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin:10px 0}
+.bar i{display:block;height:100%;width:0;background:var(--sun);transition:width .3s}
+/* Checklist */
+.check label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.check input{width:22px;height:22px;margin-top:3px;accent-color:var(--teal)}
+footer{background:var(--ink);color:var(--bg);padding:28px 0;font-size:.95rem}
+footer a{color:var(--sun)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>TIC y primera infancia: tecnología con sentido</h1>
+    <p>Guía interactiva para familias y docentes de niños de 0 a 6 años. Aprende a usar la tecnología de forma pedagógica, segura y responsable.</p>
+    <nav aria-label="Secciones">
+      <a href="#principios">Principios</a>
+      <a href="#semaforo">Semáforo de uso</a>
+      <a href="#seguridad">Seguridad</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#plan">Mi plan</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="principios">
+  <div class="wrap">
+    <h2>Tres ideas para empezar</h2>
+    <div class="grid">
+      <article class="card"><span class="pill">Pedagógico</span><h3>Con propósito</h3><p>La tecnología apoya el juego, la exploración y el lenguaje. No reemplaza el abrazo, el cuento ni el juego libre.</p></article>
+      <article class="card"><span class="pill">Seguro</span><h3>Con cuidado</h3><p>Contenido apropiado, datos personales protegidos y un adulto cerca que acompaña y conversa.</p></article>
+      <article class="card"><span class="pill">Responsable</span><h3>Con equilibrio</h3><p>Tiempos acotados, rutinas claras y el ejemplo de los adultos que rodean al niño.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="semaforo" style="background:var(--sky)">
+  <div class="wrap">
+    <h2>Semáforo de uso</h2>
+    <p>Elige un color para ver qué significa en la práctica.</p>
+    <div class="tl" role="group" aria-label="Semáforo">
+      <button data-c="verde" aria-pressed="false">🟢 Verde</button>
+      <button data-c="amarillo" aria-pressed="false">🟡 Amarillo</button>
+      <button data-c="rojo" aria-pressed="false">🔴 Rojo</button>
+    </div>
+    <div class="card" id="tl-out" aria-live="polite">Selecciona un color.</div>
+  </div>
+</section>
+
+<section id="seguridad">
+  <div class="wrap">
+    <h2>Seguridad y responsabilidad</h2>
+    <details><summary>¿Qué datos no debo compartir?</summary><p>Nombre completo del niño, dirección, colegio, fotos en uniforme o ubicación en tiempo real. Antes de subir una foto, pregúntate si estarías de acuerdo cuando el niño sea adulto.</p></details>
+    <details><summary>¿Cómo elijo una aplicación?</summary><p>Busca apps sin publicidad ni compras internas, que fomenten la creatividad, sean claras para el niño y permitan jugar acompañado. Pruébala tú primero.</p></details>
+    <details><summary>¿Cuánto tiempo de pantalla es adecuado?</summary><p>La Organización Mundial de la Salud recomienda evitar pantallas en menores de 1 año y limitarlas a menos de una hora diaria entre los 2 y 4 años, siempre con acompañamiento.</p></details>
+    <details><summary>¿Qué hago si veo contenido inapropiado?</summary><p>Mantén la calma, cierra el contenido, habla con el niño sin regañarlo, activa el control parental y reporta el contenido en la plataforma.</p></details>
+  </div>
+</section>
+
+<section id="quiz" style="background:var(--sky)">
+  <div class="wrap">
+    <h2>Pon a prueba lo aprendido</h2>
+    <div class="card">
+      <div class="bar" aria-hidden="true"><i id="qbar"></i></div>
+      <p id="qcount"></p>
+      <h3 id="qtext"></h3>
+      <div id="qopts"></div>
+      <p id="qfb" aria-live="polite"></p>
+      <button class="primary" id="qnext" hidden>Siguiente</button>
+    </div>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="wrap">
+    <h2>Mi plan de acuerdos</h2>
+    <p>Marca los acuerdos que adoptarás. Se guardan en este navegador.</p>
+    <div class="card check" id="checks">
+      <label><input type="checkbox" data-k="1"> Usaré la tecnología junto al niño, conversando sobre lo que vemos.</label>
+      <label><input type="checkbox" data-k="2"> Definiremos horarios fijos y sin pantallas durante las comidas.</label>
+      <label><input type="checkbox" data-k="3"> No habrá pantallas una hora antes de dormir.</label>
+      <label><input type="checkbox" data-k="4"> Revisaré las apps y activaré el control parental.</label>
+      <label><input type="checkbox" data-k="5"> No publicaré datos que identifiquen al niño.</label>
+      <p id="pc" style="margin:14px 0 0;font-weight:700"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Recurso educativo abierto. Publícalo con GitHub Pages: <em>Settings → Pages → Deploy from a branch → main / root</em>.
+  </div>
+</footer>
+
+<script>
+/* Semáforo */
+const TL={
+ verde:"<strong>Recomendado.</strong> Cuentos digitales, videollamadas con familia, música, juegos creativos y actividades compartidas con un adulto presente.",
+ amarillo:"<strong>Con moderación.</strong> Videos o juegos en solitario, apps con anuncios y uso prolongado. Limita el tiempo y supervisa de cerca.",
+ rojo:"<strong>Evitar.</strong> Pantallas durante comidas o antes de dormir, contenido violento, redes sociales y uso como única forma de calmar al niño."
+};
+document.querySelectorAll(".tl button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tl button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  document.getElementById("tl-out").innerHTML=TL[b.dataset.c];
+}));
+
+/* Quiz */
+const Q=[
+ {q:"¿Cuál es la mejor forma de usar una tablet con un niño de 3 años?",o:["Dejarlo solo para que se concentre","Acompañarlo y conversar sobre lo que hace","Usarla para que coma sin protestar"],a:1,f:"El acompañamiento convierte la pantalla en una experiencia de aprendizaje."},
+ {q:"¿Qué dato es más seguro compartir en línea?",o:["Nombre del colegio","Foto en uniforme","Un dibujo del niño sin datos personales"],a:2,f:"Un dibujo no revela identidad, ubicación ni rutinas."},
+ {q:"¿Qué debes revisar antes de instalar una app infantil?",o:["Que no tenga publicidad ni compras internas","Que sea la más descargada","Que tenga muchos colores"],a:0,f:"Publicidad y compras internas pueden exponer al niño a riesgos."},
+ {q:"El niño hace una pataleta. ¿Qué haces?",o:["Le doy el celular para calmarlo","Valido su emoción y propongo otra actividad","Lo ignoro hasta que pare"],a:1,f:"Usar la pantalla para calmar impide que aprenda a regular sus emociones."}
+];
+let qi=0,score=0,done=false;
+const $=id=>document.getElementById(id);
+function showQ(){
+  const c=Q[qi];done=false;
+  $("qcount").textContent="Pregunta "+(qi+1)+" de "+Q.length;
+  $("qbar").style.width=(qi/Q.length*100)+"%";
+  $("qtext").textContent=c.q;$("qfb").textContent="";$("qnext").hidden=true;
+  $("qopts").innerHTML="";
+  c.o.forEach((t,i)=>{
+    const b=document.createElement("button");b.className="opt";b.textContent=t;
+    b.onclick=()=>{
+      if(done)return;done=true;
+      const ok=i===c.a;if(ok)score++;
+      b.classList.add(ok?"ok":"no");
+      if(!ok)$("qopts").children[c.a].classList.add("ok");
+      $("qfb").textContent=(ok?"¡Correcto! ":"Casi. ")+c.f;
+      $("qnext").hidden=false;
+      $("qnext").textContent=qi<Q.length-1?"Siguiente":"Ver resultado";
+    };
+    $("qopts").appendChild(b);
+  });
+}
+$("qnext").onclick=()=>{
+  qi++;
+  if(qi<Q.length)return showQ();
+  $("qbar").style.width="100%";
+  $("qcount").textContent="Resultado";
+  $("qtext").textContent="Obtuviste "+score+" de "+Q.length;
+  $("qopts").innerHTML="";$("qfb").textContent=score>=3?"¡Excelente! Ya aplicas un uso responsable de la tecnología.":"Buen comienzo. Repasa las secciones anteriores e inténtalo de nuevo.";
+  $("qnext").textContent="Reiniciar";
+  $("qnext").onclick=()=>{qi=0;score=0;location.hash="#quiz";location.reload()};
+};
+showQ();
+
+/* Plan (localStorage con protección) */
+const boxes=[...document.querySelectorAll("#checks input")];
+let saved={};
+try{saved=JSON.parse(localStorage.getItem("tic-pi-plan")||"{}")}catch(e){}
+function upd(){
+  const n=boxes.filter(b=>b.checked).length;
+  $("pc").textContent=n+" de "+boxes.length+" acuerdos adoptados";
+  try{localStorage.setItem("tic-pi-plan",JSON.stringify(Object.fromEntries(boxes.map(b=>[b.dataset.k,b.checked]))))}catch(e){}
+}
+boxes.forEach(b=>{b.checked=!!saved[b.dataset.k];b.addEventListener("change",upd)});
+upd();
+</script>
+</body>
+</html>
